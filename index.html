@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Pokédex - Clásica</title>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="pokedex">
+        <!-- Parte superior roja -->
+        <div class="pokedex-top">
+            <div class="led light"></div>
+            <div class="led blue"></div>
+            <div class="led green"></div>
+            <div class="pokedex-screen-container">
+                <div class="screen-frame">
+                    <div class="screen">
+                        <!-- Pantalla donde se muestra el Pokémon -->
+                        <div class="pokemon-display">
+                            <img id="poke-img" class="poke-img" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png" alt="Pokémon">
+                            <div class="pokemon-id" id="poke-id">Nº 025</div>
+                        </div>
+                    </div>
+                    <div class="screen-buttons">
+                        <div class="btn-circle red"></div>
+                        <div class="btn-line"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Parte inferior negra/roja -->
+        <div class="pokedex-bottom">
+            <div class="info-panel">
+                <div class="pokemon-name" id="poke-name">Pikachu</div>
+                <div class="pokemon-types" id="poke-types">
+                    <span class="type-badge electric">Eléctrico</span>
+                </div>
+                <div class="pokemon-stats" id="poke-stats">
+                    <div class="stat-row"><span>HP</span><span>35</span></div>
+                    <div class="stat-row"><span>Ataque</span><span>55</span></div>
+                    <div class="stat-row"><span>Defensa</span><span>40</span></div>
+                    <div class="stat-row"><span>At. Esp.</span><span>50</span></div>
+                    <div class="stat-row"><span>Def. Esp.</span><span>50</span></div>
+                    <div class="stat-row"><span>Velocidad</span><span>90</span></div>
+                </div>
+            </div>
+            <div class="controls">
+                <div class="search-area">
+                    <input type="text" id="pokemon-input" placeholder="Nombre o número" autocomplete="off">
+                    <button id="search-btn">🔍 Buscar</button>
+                </div>
+                <div class="d-pad">
+                    <div class="d-pad-up">▲</div>
+                    <div class="d-pad-left">◀</div>
+                    <div class="d-pad-down">▼</div>
+                    <div class="d-pad-right">▶</div>
+                </div>
+                <div class="action-buttons">
+                    <div class="action-btn a">A</div>
+                    <div class="action-btn b">B</div>
+                </div>
+            </div>
+            <div class="footer-credit">
+              
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
